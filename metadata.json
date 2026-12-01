@@ -1,0 +1,6 @@
+{
+  "name": "ResQ Intelligence",
+  "description": "AI-powered flood damage assessment and emergency response platform for the Adyar River flood corridor, Chennai, Tamil Nadu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
